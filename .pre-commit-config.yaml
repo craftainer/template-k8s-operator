@@ -63,7 +63,7 @@ repos:
   # that directory only. Keep the rev equal to the ruff the Python
   # templates pin in pyproject.toml.
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.6
+    rev: v0.17.7
     hooks:
       - id: ruff-check
         name: ruff check (.github/scripts)
@@ -151,7 +151,7 @@ repos:
       # per-line `# hadolint ignore=DL3008` with a reason.
       - id: hadolint
         name: hadolint (Dockerfile lint)
-        entry: hadolint/hadolint:v2.15.1 hadolint --failure-threshold warning
+        entry: hadolint/hadolint:v2.16.1 hadolint --failure-threshold warning
         language: docker_image
         files: ^(\.devcontainer/)?Dockerfile$
         stages: [pre-commit, manual]
