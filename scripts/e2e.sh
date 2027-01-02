@@ -25,7 +25,7 @@ cd "$(dirname "$0")/.."
 # kindest/node for Kubernetes 1.37.0, by digest (kind v0.33.0's release notes).
 KIND_NODE_IMAGE="kindest/node:v1.37.0@sha256:a1ed56cfb0e7b93589bdf97c8cd566405a265939e3620fc4f5de89adff580ae5"
 # renovate: datasource=github-releases depName=cert-manager/cert-manager
-CERT_MANAGER_VERSION="v1.21.3"
+CERT_MANAGER_VERSION="v1.22.0"
 CERT_MANAGER_SHA256="c04a51295adda2b1a775146751f973e787190778c7f35180861d9678876e5c74"
 
 repo="$(basename "$PWD" | tr '[:upper:]' '[:lower:]')"
